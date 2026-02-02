@@ -10,7 +10,7 @@ const PORT = 7021;
 // The secret provided to the service (please store securely in production)
 const WEBHOOK_SECRET = process.env.WEBHOOK_SECRET; // whs_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 if (!WEBHOOK_SECRET) {
-  console.error('Error: WEBHOOK_SECRET environment variable is not set. You can create a webhook in Integrationg & API section of your project dashboard.');
+  console.error('Error: WEBHOOK_SECRET environment variable is not set. You can create a webhook in Integrations & API section of your project dashboard.');
   process.exit(1);
 }
 
