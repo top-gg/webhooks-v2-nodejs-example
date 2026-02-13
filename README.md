@@ -1,8 +1,5 @@
 # Top.gg Webhooks V2 Example
 
-> [!IMPORTANT]  
-> As of the time of this commit, this feature has not launched yet. Please use this as a reference point for integration and library development until then.
-
 This repo explains how to securely receive and verify webhooks from Top.gg using Node.js and Express. Webhooks allow your application to receive real-time updates directly from Top.gg.
 
 ## 1. Prerequisites
